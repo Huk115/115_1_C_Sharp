@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Windows.Forms;
 
-namespace Friend_File
+namespace Coin_Toss
 {
     static class Program
     {

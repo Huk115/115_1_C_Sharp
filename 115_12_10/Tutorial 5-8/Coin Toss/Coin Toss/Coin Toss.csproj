@@ -5,11 +5,11 @@
     <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
     <ProductVersion>8.0.30703</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
-    <ProjectGuid>{E6A40F9A-BD03-4C36-89F6-B171618EF998}</ProjectGuid>
+    <ProjectGuid>{00107281-3AEC-4D56-B0DB-E25E5141884A}</ProjectGuid>
     <OutputType>WinExe</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
-    <RootNamespace>Friend_File</RootNamespace>
-    <AssemblyName>Friend File</AssemblyName>
+    <RootNamespace>Coin_Toss</RootNamespace>
+    <AssemblyName>Coin Toss</AssemblyName>
     <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
     <TargetFrameworkProfile>
     </TargetFrameworkProfile>
@@ -80,6 +80,12 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Heads1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Tails1.bmp" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
