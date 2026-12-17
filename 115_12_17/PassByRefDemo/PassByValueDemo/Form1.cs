@@ -1,4 +1,11 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace PassByValueDemo
@@ -10,25 +17,23 @@ namespace PassByValueDemo
             InitializeComponent();
         }
 
-        private void btnStart_Click(object sender, EventArgs e)
+        private void txtOriginalValue_TextChanged(object sender, EventArgs e)
         {
             int inputValue;
-
             if (int.TryParse(txtOriginalValue.Text, out inputValue))
             {
-                ModifyValue(ref inputValue);
-                lblModifiedValue.Text = inputValue.ToString();
+                ModifyValue(inputValue);
+                lblModifyingValue.Text = inputValue.ToString();
             }
             else
             {
-                MessageBox.Show("請輸入有效的整數值。");
+                MessageBox.Show("請輸入有效的整數值");
             }
         }
-
-        private void ModifyValue(ref int value)
+        private void ModifyValue(int inputValue)
         {
-            value *= 10;
-            lblModifyingValue.Text = value.ToString();
+            inputValue *= 10; // 嘗試修改傳入的值
+            lblModifyingValue.Text = inputValue.ToString(); // 顯示修改後的值
         }
     }
 }
